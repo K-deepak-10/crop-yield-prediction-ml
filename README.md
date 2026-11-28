@@ -2,6 +2,9 @@
 
 A friendly Streamlit web application based on `Crop_Yield_Base_Paper_Reviewed_Fixed.ipynb`.
 
+For the Live Demo Website
+https://crop-yield-prediction-ml-3nfatgnmneswocbkzsqind.streamlit.app/
+
 ## Features
 - Sidebar navigation: Overview, Dataset Explorer, Model Lab, Predict Yield, About & Method
 - CSV upload or local `data/yield_df.csv`
